@@ -1,0 +1,14 @@
+name: Payment Ledger CI
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+jobs:
+  ledger-ci-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Dummy CI check
+        run: echo "Dummy CI passed"
